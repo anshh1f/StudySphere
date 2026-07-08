@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudySphere - Mood Tracker</title>
+
+    <link rel="stylesheet" href="mood.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<div class="page-header">
+    <button class="back-btn" onclick="goBack()">
+        ← Back
+    </button>
+</div>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>😊 Mood Tracker</h1>
+
+        <p class="subtitle">
+            How are you feeling today?
+        </p>
+
+        <div class="emoji-container">
+
+            <button class="emoji" data-mood="Happy">😀</button>
+
+            <button class="emoji" data-mood="Excited">😄</button>
+
+            <button class="emoji" data-mood="Good">🙂</button>
+
+            <button class="emoji" data-mood="Okay">😐</button>
+
+            <button class="emoji" data-mood="Sad">😔</button>
+
+            <button class="emoji" data-mood="Stressed">😭</button>
+
+        </div>
+
+        <div class="today">
+
+            <h2>Today's Mood</h2>
+
+            <h3 id="selectedMood">
+                No Mood Selected
+            </h3>
+
+        </div>
+
+        <button id="saveBtn">
+            Save Mood
+        </button>
+
+    </div>
+
+    <div class="history">
+
+        <h2>Mood History</h2>
+
+        <ul id="historyList">
+
+        </ul>
+
+    </div>
+
+</div>
+
+<script src="mood.js"></script>
+
+</body>
+</html>

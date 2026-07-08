@@ -1,0 +1,307 @@
+/* ==========================
+   StudySphere Leaderboard
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#f4f7fb;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:40px;
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    width:100%;
+
+    max-width:1000px;
+
+}
+
+/* ==========================
+   Heading
+========================== */
+
+h1{
+
+    text-align:center;
+
+    color:#2563eb;
+
+    font-size:40px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#666;
+
+    margin:15px 0 40px;
+
+}
+
+/* ==========================
+   Top 3 Players
+========================== */
+
+.top-three{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-end;
+
+    gap:25px;
+
+    margin-bottom:50px;
+
+}
+
+.player{
+
+    background:white;
+
+    width:220px;
+
+    text-align:center;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.player:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.avatar{
+
+    font-size:70px;
+
+    margin-bottom:15px;
+
+}
+
+.player h2{
+
+    color:#2563eb;
+
+    margin-bottom:10px;
+
+}
+
+.player p{
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    color:#555;
+
+}
+
+/* Winner */
+
+.first{
+
+    transform:scale(1.1);
+
+    border-top:8px solid gold;
+
+}
+
+.second{
+
+    border-top:8px solid silver;
+
+}
+
+.third{
+
+    border-top:8px solid #cd7f32;
+
+}
+
+/* ==========================
+   Leaderboard Table
+========================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+thead{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+th{
+
+    padding:18px;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+td{
+
+    padding:16px;
+
+    text-align:center;
+
+    border-bottom:1px solid #eee;
+
+}
+
+tbody tr{
+
+    transition:.3s;
+
+}
+
+tbody tr:hover{
+
+    background:#eef4ff;
+
+}
+
+/* Rank Colors */
+
+.gold{
+
+    color:#FFD700;
+
+    font-weight:bold;
+
+}
+
+.silver{
+
+    color:#8c8c8c;
+
+    font-weight:bold;
+
+}
+
+.bronze{
+
+    color:#cd7f32;
+
+    font-weight:bold;
+
+}
+
+/* XP Badge */
+
+.xp{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:900px){
+
+    .top-three{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .player{
+
+        width:100%;
+
+        max-width:320px;
+
+    }
+
+    .first{
+
+        transform:none;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    body{
+
+        padding:20px;
+
+    }
+
+    table{
+
+        font-size:14px;
+
+    }
+
+    th,td{
+
+        padding:12px;
+
+    }
+
+    h1{
+
+        font-size:32px;
+
+    }
+    
+
+}

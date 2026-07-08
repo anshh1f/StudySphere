@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudySphere - Leaderboard</title>
+
+    <link rel="stylesheet" href="leaderboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<a href="index.html" class="back-btn">
+    ← Back
+</a>
+<div class="container">
+
+    <h1>🏆 Leaderboard</h1>
+
+    <p class="subtitle">
+        Keep studying and climb the rankings!
+    </p>
+
+    <div class="top-three">
+
+        <div class="player second">
+            <div class="avatar">🥈</div>
+            <h2 id="secondName">Rahul</h2>
+            <p id="secondXP">320 XP</p>
+        </div>
+
+        <div class="player first">
+            <div class="avatar">🥇</div>
+            <h2 id="firstName">You</h2>
+            <p id="firstXP">450 XP</p>
+        </div>
+
+        <div class="player third">
+            <div class="avatar">🥉</div>
+            <h2 id="thirdName">Sana</h2>
+            <p id="thirdXP">280 XP</p>
+        </div>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Rank</th>
+
+                <th>Name</th>
+
+                <th>XP</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="leaderboardBody">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="leaderboard.js"></script>
+
+</body>
+</html>

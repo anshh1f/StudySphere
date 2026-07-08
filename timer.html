@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySphere - Pomodoro Timer</title>
+
+    <link rel="stylesheet" href="timer.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div class="page-header">
+    <button class="back-btn" onclick="goBack()">
+        ← Back
+    </button>
+</div>
+
+<div class="container">
+
+    <div class="timer-card">
+
+        <h1>🍅 Pomodoro Timer</h1>
+
+        <p class="subtitle">
+            Stay focused and boost your productivity.
+        </p>
+
+        <div class="mode">
+            <span id="modeText">Focus Time</span>
+        </div>
+
+        <div class="timer">
+
+            <h2 id="time">25:00</h2>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="startBtn">▶ Start</button>
+
+            <button id="pauseBtn">⏸ Pause</button>
+
+            <button id="resetBtn">🔄 Reset</button>
+
+        </div>
+
+    </div>
+
+    <div class="stats">
+
+        <div class="box">
+
+            <h3>Today's Sessions</h3>
+
+            <p id="sessions">0</p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Study Minutes</h3>
+
+            <p id="studyMinutes">0</p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>XP Earned</h3>
+
+            <p id="xp">0</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="timer.js"></script>
+
+</body>
+</html>
